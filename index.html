@@ -3,19 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Sandesh Pawar - Backend Developer Portfolio. Skilled in C++, Node.js, Express, and more.">
+    <meta name="theme-color" content="#050507" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+    <meta name="description" content="Sandesh Pawar - Backend Developer Portfolio. Skilled in C++, Node.js, Express, PostgreSQL, and MongoDB.">
     <meta name="author" content="Sandesh Pawar">
-    <title>Sandesh Pawar Portfolio</title>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Montserrat:wght@400;700&display=swap">
+    <title>Sandesh Pawar — Backend Developer</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
-    <!-- Floating Navigation -->
-    <nav class="navbar">
+    <!-- Progressive Scroll Edge Blur & Fade Mask -->
+    <div class="scroll-edge-mask" aria-hidden="true"></div>
+
+    <!-- Floating Translucent Navigation -->
+    <nav class="navbar" aria-label="Primary navigation">
         <div class="nav-links">
-            <a href="#hero">Home</a>
+            <span class="nav-indicator" aria-hidden="true"></span>
+            <a href="#hero" class="active">Overview</a>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
@@ -24,170 +28,75 @@
         </div>
     </nav>
 
-    <div class="container">
-        <!-- photo section vertical left side image-->
-        <section class="photo animate">
-            <img src="public\image.png" alt="Sandesh Pawar Profile Picture">
-        </section>
+    <div class="container" id="app-container">
+        <!-- Portrait Column -->
+        <aside class="photo">
+            <img src="public/image.png" alt="Sandesh Pawar Portrait">
+        </aside>
 
-        <!-- hero section -->
-        <header id="hero" class="user-card animate">
+        <!-- Hero Section -->
+        <header id="hero" class="user-card">
             <h1 id="main-name">Sandesh Pawar</h1>
-            <h4 id="passion">Backend Developer</h4> 
+            <p id="passion">Backend Developer</p>
             <div class="hero-btns">
-                <a href="public\sandesh-pawar-resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-download"><i class="fas fa-download"></i> Resume</a>
+                <a href="public/sandesh-pawar-resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-download">
+                    <i class="fas fa-download" aria-hidden="true"></i>
+                    <span>Resume</span>
+                </a>
                 <a href="#contact" class="btn-contact">Get In Touch</a>
             </div>
         </header>
 
-        <!-- self information -->
+        <!-- Main Content -->
         <main class="self-card">
-            <!-- about section -->
+            <!-- About Section -->
             <section id="about" class="about animate">
-                <h3 class="section-title">About Me</h3>
-                <p class="about-text">   I am Sandesh Pawar and I am from Maharashtra. 
-                                Currently I am in 2nd year in CSE DEPARTMENT in BANGALORE INSTITUTE OF TECHNOLOGY. 
-                                I am passionate about learning new things in the field of technology, especially programming and web development. 
-                                I have basic knowledge of C++, HTML, CSS, and JavaScript, and I enjoy practicing these skills through small projects and experiments. 
-                                I also participated in a hackathon project that aimed to help small businesses and artisans in India through technology, which helped me improve my teamwork and problem-solving skills. I always try to learn and grow every day so that I can achieve my goals and build a successful career in the IT field. I believe that with hard work and dedication, I can make a positive impact in the future.
-                </p>
+                <h2 class="section-title">About Me</h2>
+                <p class="about-text">I am Sandesh Pawar from Maharashtra, currently a 2nd-year Computer Science &amp; Engineering student at Bangalore Institute of Technology. I am passionate about building reliable backend architectures, RESTful APIs, and full-stack web applications. With foundations in C++, JavaScript, Node.js, Express, PostgreSQL, and MongoDB, I enjoy turning real-world ideas into scalable code—including hackathon projects designed to empower small businesses and artisans across India.</p>
             </section>
 
-            <!-- skills part should be below the about -->
+            <!-- Skills Section -->
             <section id="skills" class="skills animate">
-                <h3 class="section-title">My Technical Skills</h3>
-                
-                <div class="skill-wrapper">
-                    <div class="skill-info">
-                        <button class="skill-tag c" data-info="C is a powerful general-purpose programming language, used for operating systems and embedded systems.">C</button>
-                        <!-- <span class="skill-percentage">80%</span> -->
-                    </div>
-                    <!-- <div class="progress-bar">
-                        <div class="progress c-fill"></div>
-                    </div> -->
+                <div class="section-header-row">
+                    <h2 class="section-title">My Technical Skills</h2>
+                    <span class="section-hint">Hover or tap any skill to inspect</span>
                 </div>
-                
-                <div class="skill-wrapper">
-                    <div class="skill-info">
-                        <button class="skill-tag cpp" data-info="C++ is an extension of C that adds object-oriented features, widely used for high-performance applications.">C++</button>
-                        <!-- <span class="skill-percentage">80%</span> -->
-                    </div>
-                    <!-- <div class="progress-bar">
-                        <div class="progress cpp-fill"></div>
-                    </div> -->
-                </div>
-                <div class="skill-wrapper">
-                    <div class="skill-info">
-                        <button class="skill-tag java" data-info="Java is a high-level, object-oriented programming language used to build web apps, mobile apps, desktop software, and enterprise systems.">Java</button>
-                        <!-- <span class="skill-percentage">80%</span> -->
-                    </div>
-                    <!-- <div class="progress-bar">
-                        <div class="progress c-fill"></div>
-                    </div> -->
-                </div>
-                <div class="skill-wrapper">
-                    <div class="skill-info">
-                        <button class="skill-tag html" data-info="HTML (HyperText Markup Language) is the standard markup language for creating web pages.">HTML</button>
-                        <!-- <span class="skill-percentage">100%</span> -->
-                    </div>
-                    <!-- <div class="progress-bar">
-                        <div class="progress html-fill"></div>
-                    </div> -->
-                </div>
-                <div class="skill-wrapper">
-                    <div class="skill-info">
-                        <button class="skill-tag css" data-info="CSS (Cascading Style Sheets) is used for describing the presentation of a document written in HTML.">CSS</button>
-                        <!-- <span class="skill-percentage">50%</span> -->
-                    </div>
-                    <!-- <div class="progress-bar">
-                        <div class="progress css-fill"></div>
-                    </div> -->
-                </div>
-                <div class="skill-wrapper">
-                    <div class="skill-info">
-                        <button class="skill-tag js" data-info="JavaScript is a versatile programming language that enables interactive web pages and backend logic.">JavaScript</button>
-                        <!-- <span class="skill-percentage">90%</span> -->
-                    </div>
-                    <!-- <div class="progress-bar">
-                        <div class="progress javascript-fill"></div>
-                    </div> -->
-                </div>
-                <div class="skill-wrapper">
-                    <div class="skill-info">
-                        <button class="skill-tag node" data-info="Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine for server-side development.">Node Js</button>
-                        <!-- <span class="skill-percentage">60%</span> -->
-                    </div>
-                    <!-- <div class="progress-bar">
-                        <div class="progress node-fill"></div>
-                    </div> -->
-                </div>
-                <div class="skill-wrapper">
-                    <div class="skill-info">
-                        <button class="skill-tag express" data-info="Express.js is a minimal and flexible Node.js web application framework.">Express</button>
-                        <!-- <span class="skill-percentage">60%</span> -->
-                    </div>
-                    <!-- <div class="progress-bar">
-                        <div class="progress exp-fill"></div>
-                    </div> -->
-                </div>
-                <div class="skill-wrapper">
-                    <div class="skill-info">
-                        <button class="skill-tag MongoDB" data-info="MongoDB is a NoSQL database that stores data in flexible JSON-like documents instead of tables.
-It is commonly used in modern web applications with Node.js and the MERN stack.">MongoDB</button>
-                        <!-- <span class="skill-percentage">100%</span> -->
-                    </div>
-                    <!-- <div class="progress-bar">
-                        <div class="progress html-fill"></div>
-                    </div> -->
-                </div>
-                <div class="skill-wrapper">
-                    <div class="skill-info">
-                        <button class="skill-tag MongoDB" data-info="SQL (Structured Query Language): A standard language used to store, retrieve, update, and manage data in relational databases.
-It is commonly used in modern web applications with Node.js and the MERN stack.">SQL</button>
-                        <!-- <span class="skill-percentage">100%</span> -->
-                    </div>
-                    <!-- <div class="progress-bar">
-                        <div class="progress html-fill"></div>
-                    </div> -->
+
+                <div class="skills-grid">
+                    <button type="button" class="skill-tag c" data-category="Systems" data-info="C is a powerful general-purpose programming language used for operating systems, compilers, and embedded systems." aria-haspopup="dialog">C</button>
+                    <button type="button" class="skill-tag cpp" data-category="Systems" data-info="C++ is an extension of C that adds object-oriented and generic programming features, widely used for high-performance applications and DSA." aria-haspopup="dialog">C++</button>
+                    <button type="button" class="skill-tag java" data-category="Backend & OOP" data-info="Java is a high-level, object-oriented programming language used to build web backends, Android apps, desktop software, and enterprise systems." aria-haspopup="dialog">Java</button>
+                    <button type="button" class="skill-tag html" data-category="Frontend" data-info="HTML (HyperText Markup Language) is the standard semantic markup language for structuring web pages and accessible interfaces." aria-haspopup="dialog">HTML</button>
+                    <button type="button" class="skill-tag css" data-category="Frontend" data-info="CSS (Cascading Style Sheets) controls layout, responsive typography, visual hierarchy, materials, and fluid motion on the web." aria-haspopup="dialog">CSS</button>
+                    <button type="button" class="skill-tag js" data-category="Language" data-info="JavaScript is a versatile programming language powering interactive client experiences and asynchronous server-side logic." aria-haspopup="dialog">JavaScript</button>
+                    <button type="button" class="skill-tag node" data-category="Runtime" data-info="Node.js is an event-driven JavaScript runtime built on Chrome's V8 engine for scalable network and backend applications." aria-haspopup="dialog">Node Js</button>
+                    <button type="button" class="skill-tag express" data-category="Backend Framework" data-info="Express.js is a minimal and flexible Node.js web application framework for building RESTful APIs and middleware pipelines." aria-haspopup="dialog">Express</button>
+                    <button type="button" class="skill-tag mongodb" data-category="NoSQL Database" data-info="MongoDB is a document-oriented NoSQL database that stores flexible JSON-like records, commonly paired with Node.js backends." aria-haspopup="dialog">MongoDB</button>
+                    <button type="button" class="skill-tag sql" data-category="Relational Database" data-info="SQL (Structured Query Language) powers relational databases like PostgreSQL with strict schemas, joins, foreign keys, and ACID transactions." aria-haspopup="dialog">SQL</button>
                 </div>
             </section>
 
-
-
-
-            <!-- <div class="skils animate">
-                <h3 id="about-title">My Technical Skills</h3>
-                <h2 class="skill-tag cpp">C++</h2>
-                <h2 class="skill-tag c">c</h2>
-                <h2 class="skill-tag html">HTML</h2>
-                <h2 class="skill-tag css">CSS</h2>
-                <h2 class="skill-tag js">JavaScript</h2>
-                <h2 class="skill-tag node">Node Js</h2>
-                <h2 class="skill-tag express">Express</h2>
-            </div> -->
-
+            <!-- Projects Section -->
             <section id="projects" class="projects">
-                <h3 class="section-title">Projects</h3>
-                
+                <h2 class="section-title animate">Projects</h2>
+
                 <div class="project-grid">
                     <!-- 1st project -->
-                    <div class="project-card animate">
+                    <article class="project-card animate">
                         <div class="project-header">
-                            <h3 class="project-name">TYPEDOC-HANDWRITTEN TO TYPED DOCUMENT</h3>
+                            <h3 class="project-name">LEETCODE METRICS APP</h3>
                             <div class="project-tags">
-                                <span class="skill-tags react">React</span>
-                                <span class="skill-tags node">Node js</span>
-                                <span class="skill-tags express">Express</span>
-                                <span class="skill-tags mistralAI">Mistral AI</span>
-                                <span class="skill-tags firebase">Firebase</span>
+                                <span class="skill-tags html">HTML</span>
+                                <span class="skill-tags css">CSS</span>
+                                <span class="skill-tags js">JavaScript</span>
                             </div>
                         </div>
-                        <p class="description">HandWritten PDF to Typed PDF is a web-based application that converts handwritten PDF documents into clean, readable typed PDFs. The system allows users to upload scanned or handwritten files, extracts text using OCR (Optical Character Recognition), and generates a properly formatted digital document.This project aims to simplify the process of digitizing handwritten notes, assignments, and documents, making them easier to store, edit, and share. It provides a fast, user-friendly interface and helps improve accessibility and productivity for students and professionals.</p>
-                        <a href="https://typed-doc.web.app/" target="_blank" class="check-it-btn">Try it</a>
-                    </div>
+                        <p class="description">LeetMatric is a JavaScript-based web application that fetches and visualizes a user’s LeetCode problem-solving statistics. It uses the LeetCode GraphQL API to display difficulty-wise progress through interactive circular charts.</p>
+                        <a href="https://github.com/sandeshpawar10/LeetCode-Matrics-App" target="_blank" rel="noopener noreferrer" class="check-it-btn">View on GitHub <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    </article>
 
                     <!-- 2nd project -->
-                    <div class="project-card animate">
+                    <article class="project-card animate">
                         <div class="project-header">
                             <h3 class="project-name">MOVIE SEARCH APP</h3>
                             <div class="project-tags">
@@ -197,11 +106,11 @@ It is commonly used in modern web applications with Node.js and the MERN stack."
                             </div>
                         </div>
                         <p class="description">Allows users to search for movies and view detailed information in real time. The app fetches data from the TMDB API and displays movie details with filters for Hollywood and Bollywood.</p>
-                        <a href="https://github.com/sandeshpawar10/Movie-Info-Project" target="_blank" class="check-it-btn">View on GitHub</a>
-                    </div>
+                        <a href="https://github.com/sandeshpawar10/Movie-Info-Project" target="_blank" rel="noopener noreferrer" class="check-it-btn">View on GitHub <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    </article>
 
                     <!-- 3rd project -->
-                    <div class="project-card animate">
+                    <article class="project-card animate">
                         <div class="project-header">
                             <h3 class="project-name">BOOKSTORE API DRIZZLE</h3>
                             <div class="project-tags">
@@ -210,11 +119,11 @@ It is commonly used in modern web applications with Node.js and the MERN stack."
                             </div>
                         </div>
                         <p class="description">The Bookstore REST API is a backend application built using Node.js, Express, Drizzle ORM, and PostgreSQL, designed to manage books and authors with proper relational database principles. The project implements UUID-based primary keys, foreign key relationships, and referential integrity, ensuring that every book is associated with a valid author.</p>
-                        <a href="https://github.com/sandeshpawar10/Bookstore-Api-Drizzle-Project/tree/main" target="_blank" class="check-it-btn">View on GitHub</a>
-                    </div>
+                        <a href="https://github.com/sandeshpawar10/Bookstore-Api-Drizzle-Project/tree/main" target="_blank" rel="noopener noreferrer" class="check-it-btn">View on GitHub <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    </article>
 
                     <!-- 4th project -->
-                    <div class="project-card animate">
+                    <article class="project-card animate">
                         <div class="project-header">
                             <h3 class="project-name">URL SHORTENER</h3>
                             <div class="project-tags">
@@ -224,11 +133,11 @@ It is commonly used in modern web applications with Node.js and the MERN stack."
                             </div>
                         </div>
                         <p class="description">I developed a production-ready URL Shortener Backend using Node.js, Express.js, PostgreSQL, and Drizzle ORM that allows users to securely generate and manage shortened URLs with JWT-based authentication and salted password hashing. The project includes RESTful APIs for user registration, login, URL shortening, and redirection, along with relational database design using PostgreSQL foreign key relationships. I also integrated Docker for containerized backend and database setup, used Zod for request validation, and NanoID for generating unique short codes, making the system scalable, secure, and deployment-ready.</p>
-                        <a href="https://github.com/sandeshpawar10/URL-Shortner-Project" target="_blank" class="check-it-btn">View on GitHub</a>
-                    </div>
+                        <a href="https://github.com/sandeshpawar10/URL-Shortner-Project" target="_blank" rel="noopener noreferrer" class="check-it-btn">View on GitHub <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    </article>
 
-                    <!-- 5TH PROJECT -->
-                    <div class="project-card animate">
+                    <!-- 5th project -->
+                    <article class="project-card animate">
                         <div class="project-header">
                             <h3 class="project-name">MOVIE BOOKING WEB APP</h3>
                             <div class="project-tags">
@@ -238,76 +147,130 @@ It is commonly used in modern web applications with Node.js and the MERN stack."
                             </div>
                         </div>
                         <p class="description">A full-stack Movie Booking System web application that allows users to browse movies, select theatres and show timings, choose seats in real time, and securely book tickets through an integrated online payment gateway. The platform provides a smooth and interactive booking experience with dynamic seat management, user authentication, and admin controls for managing movies and shows. The project is built using modern web technologies with a scalable backend, database integration, and Razorpay payment support, making it a complete real-world cinema ticket booking solution.</p>
-                        <a href="https://github.com/sandeshpawar10/Movie-Booking-App/tree/main" target="_blank" class="check-it-btn">View on GitHub</a>
-                    </div>
+                        <a href="https://github.com/sandeshpawar10/Movie-Booking-App/tree/main" target="_blank" rel="noopener noreferrer" class="check-it-btn">View on GitHub <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    </article>
 
-                    <div class="project-card animate">
+                    <!-- 6th project -->
+                    <article class="project-card animate">
                         <div class="project-header">
-                            <h3 class="project-name">BE HONEST</h3>
+                            <h3 class="project-name">beHonest</h3>
                             <div class="project-tags">
                                 <span class="skill-tags node">Node js</span>
                                 <span class="skill-tags express">Express</span>
                                 <span class="skill-tags react">React</span>
-                                <span class="skill-tags MongoDB">MongoDB</span>
+                                <span class="skill-tags js">JavaScript</span>
                             </div>
                         </div>
-                        <p class="description">beHonest is an AI-powered Lost & Found platform designed specifically for college campuses. The platform helps students recover lost belongings securely while encouraging honest behavior through a fair reward system.
-In traditional lost-and-found systems, students who find an item often do not know its owner, and students who lose an item have no efficient way to locate it. beHonest solves this problem by providing a centralized digital platform where found items and lost item reports can be uploaded, matched, verified, and returned safely.</p>
-                        <a href="https://behonest-xi.vercel.app/" target="_blank" class="check-it-btn">Try it</a>
-                    </div>
-
+                        <p class="description">beHonest is an AI-powered Lost &amp; Found platform designed specifically for college campuses. The platform helps students recover lost belongings securely while encouraging honest behavior through a fair reward system. In traditional lost-and-found systems, students who find an item often do not know its owner, and students who lose an item have no efficient way to locate it. beHonest solves this problem by providing a centralized digital platform where found items and lost item reports can be uploaded, matched, verified, and returned safely.</p>
+                        <a href="https://github.com/sandeshpawar10/beHonest/tree/main" target="_blank" rel="noopener noreferrer" class="check-it-btn">View on GitHub <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    </article>
                 </div>
             </section>
 
+            <!-- Hobbies Section -->
             <section id="hobbies" class="hobbies animate">
-                <h3 class="section-title">Other Hobbies</h3>
+                <h2 class="section-title">Other Hobbies</h2>
                 <div class="hobby-card">
                     <h3 class="hobby-name">🏃 Marathon Runner</h3>
                     <p class="description">Marathon running is one of my key hobbies and has played an important role in building my discipline, stamina, and mental resilience. Personal best: 10 km in 49 minutes. Secured 3rd rank in Kolhapur Ruggedian Marathon (2019).</p>
                     <div class="hobby-gallery">
-                        <img src="public\WhatsApp Image 2026-01-02 at 12.48.44 AM.jpeg" alt="Marathon Image 1">
-                        <img src="public\WhatsApp Image 2026-01-02 at 12.48.36 AM.jpeg" alt="Marathon Image 2">
-                        <img src="public\LKMM_050120_SHREYASH_(479).jpeg" alt="Marathon Image 3">
+                        <button type="button" class="gallery-item" data-index="0" aria-label="View Marathon Image 1">
+                            <img src="public/WhatsApp Image 2026-01-02 at 12.48.44 AM.jpeg" alt="Kolhapur Ruggedian Marathon finish moment">
+                        </button>
+                        <button type="button" class="gallery-item" data-index="1" aria-label="View Marathon Image 2">
+                            <img src="public/WhatsApp Image 2026-01-02 at 12.48.36 AM.jpeg" alt="Marathon podium recognition">
+                        </button>
+                        <button type="button" class="gallery-item" data-index="2" aria-label="View Marathon Image 3">
+                            <img src="public/LKMM_050120_SHREYASH_(479).jpeg" alt="Marathon race action shot">
+                        </button>
                     </div>
-                    <a href="https://www.townscript.com/e/ruggedian-kolhapur-run-2019-ultra-marathon-123041/results?bib=E10689" target="_blank" class="check-it-btn">View My Record</a>
+                    <a href="https://www.townscript.com/e/ruggedian-kolhapur-run-2019-ultra-marathon-123041/results?bib=E10689" target="_blank" rel="noopener noreferrer" class="check-it-btn">View My Record <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
                 </div>
-
             </section>
         </main>
 
-        
-
-
-
-        <!-- contact -->
+        <!-- Contact Section -->
         <footer id="contact" class="contact-section">
-            <h3 class="section-title">Get In Touch</h3>
+            <h2 class="section-title">Get In Touch</h2>
             <div class="contact-grid">
                 <div class="contact-info">
-                    <p><i class="fas fa-envelope"></i><a href="mailto:sandeshpawar2232@gmail.com"> <span>sandeshpawar2232@gmail.com</span></a></p>
+                    <p>
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                        <a href="mailto:sandeshpawar2232@gmail.com">sandeshpawar2232@gmail.com</a>
+                    </p>
                 </div>
-                <!-- connections -->
                 <div class="connections">
-                    <a href="https://github.com/sandeshpawar10" target="_blank" title="GitHub">
-                        <img src="public\github-logo.png" alt="GitHub">
+                    <a href="https://github.com/sandeshpawar10" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub">
+                        <img src="public/github-logo.png" alt="GitHub">
                     </a>
-                    <a href="https://www.instagram.com/sandeshpawar__10/?__pwa=1" target="_blank" title="Instagram">
-                        <img src="public\instagram.png" alt="Instagram">
+                    <a href="https://www.instagram.com/sandeshpawar__10/?__pwa=1" target="_blank" rel="noopener noreferrer" title="Instagram" aria-label="Instagram">
+                        <img src="public/instagram.png" alt="Instagram">
                     </a>
-                    <a href="https://www.linkedin.com/in/sandesh-pawar-85669832b/" target="_blank" title="LinkedIn">
-                        <img src="public\linkedin.png" alt="LinkedIn">
+                    <a href="https://www.linkedin.com/in/sandesh-pawar-85669832b/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">
+                        <img src="public/linkedin.png" alt="LinkedIn">
                     </a>
-                    <a href="https://leetcode.com/u/sandeshpawar/" target="_blank" title="LeetCode">
-                        <img src="public\leercode logo white.jpg" alt="LeetCode">
-                    </a>            
+                    <a href="https://leetcode.com/u/sandeshpawar/" target="_blank" rel="noopener noreferrer" title="LeetCode" aria-label="LeetCode">
+                        <img src="public/leercode logo white.jpg" alt="LeetCode">
+                    </a>
                 </div>
             </div>
         </footer>
-
-        <!-- Tooltip Element -->
-        <div id="tooltip" class="tooltip"></div>
-
-        <script src="script.js"></script>
     </div>
+
+    <!-- Origin-Anchored Desktop Skill Popover -->
+    <div id="skill-popover" class="skill-popover" role="tooltip" hidden>
+        <div class="popover-meta">
+            <span class="popover-category"></span>
+        </div>
+        <p class="popover-text"></p>
+        <span class="popover-hint">Click to open full sheet</span>
+    </div>
+
+    <!-- Draggable Apple Inspector Bottom Sheet -->
+    <div id="skill-sheet-backdrop" class="sheet-backdrop" hidden></div>
+    <aside id="skill-sheet" class="apple-sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
+        <div class="sheet-handle-area" aria-hidden="true">
+            <div class="sheet-grabber"></div>
+        </div>
+        <div class="sheet-header">
+            <div>
+                <span id="sheet-category" class="sheet-category"></span>
+                <h3 id="sheet-title" class="sheet-title"></h3>
+            </div>
+            <button type="button" id="sheet-close" class="sheet-close-btn" aria-label="Close skill inspector">
+                <i class="fas fa-xmark" aria-hidden="true"></i>
+            </button>
+        </div>
+        <p id="sheet-description" class="sheet-description"></p>
+        <div id="sheet-projects-wrap" class="sheet-projects-wrap" hidden>
+            <h4 class="sheet-subtitle">Used In Projects</h4>
+            <div id="sheet-projects-list" class="sheet-projects-list"></div>
+        </div>
+    </aside>
+
+    <!-- Origin-Anchored Swipeable Photo Lightbox -->
+    <div id="photo-lightbox" class="photo-lightbox" role="dialog" aria-modal="true" aria-label="Marathon Photo Viewer" hidden>
+        <div class="lightbox-backdrop"></div>
+        <div class="lightbox-chrome">
+            <span id="lightbox-counter" class="lightbox-counter">1 / 3</span>
+            <button type="button" id="lightbox-close" class="lightbox-close-btn" aria-label="Close photo viewer">
+                <i class="fas fa-xmark" aria-hidden="true"></i>
+            </button>
+        </div>
+        <div class="lightbox-stage">
+            <button type="button" id="lightbox-prev" class="lightbox-nav-btn prev" aria-label="Previous photo">
+                <i class="fas fa-chevron-left" aria-hidden="true"></i>
+            </button>
+            <div id="lightbox-frame" class="lightbox-frame">
+                <img id="lightbox-img" src="" alt="">
+                <p id="lightbox-caption" class="lightbox-caption"></p>
+            </div>
+            <button type="button" id="lightbox-next" class="lightbox-nav-btn next" aria-label="Next photo">
+                <i class="fas fa-chevron-right" aria-hidden="true"></i>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
